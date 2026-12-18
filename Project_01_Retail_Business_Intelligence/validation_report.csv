@@ -1,0 +1,11 @@
+Validation Check,Status
+Dataset Contains Records,PASS
+Critical Fields Are Complete,PASS
+Monthly Revenue Reconciliation,PASS
+Quarterly Revenue Reconciliation,PASS
+Annual Revenue Reconciliation,PASS
+Country Revenue Reconciliation,PASS
+Category Revenue Reconciliation,PASS
+Product Revenue Reconciliation,PASS
+Product Quantity Reconciliation,PASS
+Total Profit Reconciliation,PASS
